@@ -1,3 +1,6 @@
+# Data
+data/
+
 # Python / Jupyter
 __pycache__/
 *.py[cod]
